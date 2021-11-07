@@ -97,7 +97,7 @@ The polyhedron described in above section will be printed as
  'b':[5,-3.4,0.01,0.4,2.1,0,0.3]
 }
 ``` 
-Please, notice that indentations and new line are reported for clarity reasons and may be not present in the `sapo` output. 
+Please, notice that indentations and new lines are reported for clarity reasons and may be not present in the `sapo` output. 
 
 ### Unions of Convex Polyhedra
 They are described as lists of convex polyhedra.
