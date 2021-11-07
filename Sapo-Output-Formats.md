@@ -52,9 +52,39 @@ An example of convex polyhedron representation is reported in the following:
 The non-empty unions of convex polyhedra are printed as the convex polyhedra 
 contained in it separated by empty lines.
 
-If the union of convex polyhedra is empty, `sapo` reports a line containing 
-the string `empty set`.
+If the union of convex polyhedra is the empty set, `sapo` reports a line 
+containing the string `empty set`.
 
+You can found a full example [here](https://github.com/dreossi/sapo/tree/master/examples/Influenza-splits.out).
 
 ## JSON Output Format
-Sapo can provide the outputs 
+Sapo can also print the output in JSON format by using the command line option
+`-j`.
+
+### Lists
+They are represented as in the JSON standard. 
+
+The list elements consist in objects having either the only member 
+`flowpipe`, in the case of reachability analysis, or the members `flowpipe` 
+and `parameter set` for the synthesis.
+
+### Parameter sets
+They are unions of convex polyhedra.
+
+### Flowpipes
+Every flowpipe is represented as a list of unions of convex polyhedra. 
+The `i`-th element in the list is the set of points reachable at time `i`.
+
+### Convex Polyhedra
+They are represented as linear systems of the kind `A x <= b` where `A` is an 
+`n x m`-matrix of real values and `b` is a `m`-dimensional vector. 
+
+The JSON output format describes them as objects having the members `A` and 
+`b`.
+
+### Vectors and Matrices
+They are represented as lists and row-based lists of lists, respectively.
+
+### Unions of Convex Polyhedra
+They are described as lists of convex polyhedra.
+
