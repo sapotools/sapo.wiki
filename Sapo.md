@@ -1,5 +1,3 @@
-# Sapo
-
 Sapo is a tool for the formal analysis of discrete-time polynomial dynamical systems.
 
 The problems treated by Sapo are:
