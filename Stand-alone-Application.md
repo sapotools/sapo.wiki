@@ -1,5 +1,5 @@
 The Sapo stand-alone application `sapo` accepts input in the
-[SIL file format](SIL.md) from either the standard input or a file.
+[SIL file format](Sapo-Input-Language) from either the standard input or a file.
 
 Users can execute `sapo` by either passing the path of the input file, as in
 
@@ -22,4 +22,4 @@ in JSON format by using the executable `-j` flag.
 ```
 
 In order to have more pieces of information about the output format, refer to
-[this document](Sapo Output Formats.md).
+[this document](Sapo-Output-Formats.md).
