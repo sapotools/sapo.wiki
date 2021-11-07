@@ -16,11 +16,13 @@ also when plain reachability analysis is performed.
 The text-based output format is the standard one. 
 
 ### Lists
-Every element in a list is headed by a line containing twenty `=`.
-
-Each of the elements themselves can consists in either a flowpipe alone, 
-when the reachability analysis has been performed, or a pair 
+Each of the elements in a non-empty output list consists in either a flowpipe 
+alone, when the reachability analysis has been performed, or a pair 
 parameter set-flowpipe, in the case of synthesis.
+
+The elements are separated by a line containing twenty `=`.
+
+Whenever the list is empty `sapo` outputs a line with the string `empty list`.
 
 ### Parameter sets
 Each parameter set section begins with a line exclusively containing the string 
