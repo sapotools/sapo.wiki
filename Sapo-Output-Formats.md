@@ -80,10 +80,24 @@ They are represented as linear systems of the kind `A x <= b` where `A` is an
 `n x m`-matrix of real values and `b` is a `m`-dimensional vector. 
 
 The JSON output format describes them as objects having the members `A` and 
-`b`.
+`b`. Vectors and matrices are represented as lists and row-based lists of 
+lists, respectively.
 
-### Vectors and Matrices
-They are represented as lists and row-based lists of lists, respectively.
+The polyhedron described in above section will be printed as
+```
+{
+ 'A':[[1,0,0,0],
+      [0,1,0,0],
+      [0,0,1,0],
+      [0,0,0,1],
+      [-1,0,0,0],
+      [0,-1,0,0],
+      [0,0,-1,0],
+      [0,0,0,-1]],
+ 'b':[5,-3.4,0.01,0.4,2.1,0,0.3]
+}
+``` 
+Please, notice that indentations and new line are reported for clarity reasons and may be not present in the `sapo` output. 
 
 ### Unions of Convex Polyhedra
 They are described as lists of convex polyhedra.
