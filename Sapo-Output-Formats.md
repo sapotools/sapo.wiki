@@ -1,8 +1,9 @@
 The Sapo stand-alone application, `sapo`, always prints the output as list of 
 objects. These objects vary depending on the performed analysis: if `sapo` was 
-requested to compute a reachability set, the list contains one single flowpipe; if, otherwise, the synthesis was requested, `sapo` prints a list of pairs 
+requested to compute a reachability set, the list contains one single flowpipe; 
+if, otherwise, the synthesis was requested, `sapo` prints a list of pairs 
 parameter set-flowpipe. This is due to the ability of splitting parameter set 
-into subsets and processing them independently whenever original parameter 
+into subsets and processing them independently whenever the original parameter 
 domain cannot be refined without reducing it to the empty set. The result of 
 this procedure is a distinct flowpipe for each subset and, as a consequence, 
 the synthesis outcome is a list of pairs. 
