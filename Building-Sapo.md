@@ -20,7 +20,7 @@ make
 ```
 
 This generates the executable `./bin/sapo` which supports multi-threading even though 
-[it only runs one thread by default](Multi-threading).
+[it only runs one thread by default](Stand-alone-Application.md).
 
 If you prefer to compile plain sequential code, then replace the last two lines of
 above instructions by
