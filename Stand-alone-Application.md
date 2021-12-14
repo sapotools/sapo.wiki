@@ -23,3 +23,20 @@ in JSON format by using the executable `-j` flag.
 
 In order to have more pieces of information about the output format, refer to
 [this document](Sapo-Output-Formats.md).
+
+A complete list of `sapo` command line options can be obtained by using the `-h` option.
+
+### Multi-threading
+
+Even if `sapo` was [compiled with multi-threading support](Building-Sapo.md), it only runs one thread 
+by default. In order to increase the number of threads, use the `sapo` command line option `-t`. 
+
+This option can take as parameter either nothing or one natural number greater than 0. By issuing the command
+```sh
+./bin/sapo -t path/to/file.sil
+```
+`sapo` uses the maximum number of concurrent threads for the executing architecture, while the line
+```sh
+./bin/sapo -t 5 path/to/file.sil
+```
+makes `sapo` running 5 threads. 
