@@ -23,7 +23,7 @@ sapo -j path/to/file.sil
 
 In order to have more pieces of information about the output format, refer to [this document](Sapo-Output-Formats).
 
-Some examples of SIL files are provided for your convenience in the directory [examples](sapo/examples) in this repository.
+Some examples of SIL files are provided for your convenience in the directory [examples](https://github.com/dreossi/sapo/tree/master/sapo/examples) in this repository.
 
 A complete list of `sapo` command line options can be obtained by using the `-h` option.
 
