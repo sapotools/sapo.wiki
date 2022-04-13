@@ -30,7 +30,7 @@ make
 
 This command generates both the dynamic and the static versions of `libSapo` and, whenever the requirements are met, produced the executable `./sapo/bin/sapo`. 
 
-The stand-alone application supports multi-threading even though [it only runs one thread by default](Stand-alone-Application.md#multithreading).
+The stand-alone application supports multi-threading even though [it only runs one thread by default](Stand-alone-Application.md).
 
 If you prefer to compile plain sequential code, then replace the last two lines of
 above instructions by

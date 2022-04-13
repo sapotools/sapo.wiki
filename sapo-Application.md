@@ -29,7 +29,7 @@ A complete list of `sapo` command line options can be obtained by using the `-h`
 
 ### Multi-threading
 
-Even if `sapo` was [compiled with multi-threading support](Building-Sapo.md#compile-multithreading), it only runs one thread by default. In order to increase the number of threads, use the `sapo` command line option `-t`. 
+Even if `sapo` was [compiled with multi-threading support](Building-Sapo.md, it only runs one thread by default. In order to increase the number of threads, use the `sapo` command line option `-t`. 
 
 This option can take as parameter either nothing or one natural number greater than 0. By issuing the command
 ```sh
