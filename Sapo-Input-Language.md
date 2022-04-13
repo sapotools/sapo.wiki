@@ -3,7 +3,7 @@ Sapo. Any SIL file is divided in
 
 - [Header](#header)
 - [Symbol definitions](#symdef)
-- [Matrices defnition](#matdef)
+- [Matrices definition](#matdef)
 - [Footer](#footer)
 
 ## <a name="header">Header
