@@ -21,7 +21,7 @@ The outputs, which are always written on standard output, can be also presented 
 sapo -j path/to/file.sil
 ```
 
-In order to have more pieces of information about the output format, refer to [this document](Sapo-Output-Formats.md).
+In order to have more pieces of information about the output format, refer to [this document](Sapo-Output-Formats).
 
 Some examples of SIL files are provided for your convenience in the directory [examples](sapo/examples) in this repository.
 
@@ -29,7 +29,7 @@ A complete list of `sapo` command line options can be obtained by using the `-h`
 
 ### Multi-threading
 
-Even if `sapo` was [compiled with multi-threading support](Building-Sapo.md, it only runs one thread by default. In order to increase the number of threads, use the `sapo` command line option `-t`. 
+Even if `sapo` was [compiled with multi-threading support](Building-Sapo), it only runs one thread by default. In order to increase the number of threads, use the `sapo` command line option `-t`. 
 
 This option can take as parameter either nothing or one natural number greater than 0. By issuing the command
 ```sh
