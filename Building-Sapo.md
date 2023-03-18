@@ -1,13 +1,11 @@
 <a id="requirements"></a>
 In order to compile `libSapo`, the following packages are mandatory:
 
-- a C++14-compatible compiler
+- a C++17-compatible compiler
 - <a href="https://cmake.org/">cmake</a> (version >= 3.6)
 - <a href="https://www.gnu.org/software/make/">make</a>
-- <a href="https://gmplib.org">GNU Multi-Precision Library</a>
-- <a href="https://www.gnu.org/software/glpk/">GLPK</a> (version >= 5.0)
 
-In addition to the above-mentioned packages, compiling the stand-alone application `sapo` requires the following softwares:
+In addition to the above-mentioned packages, compiling the stand-alone application `sapo` requires the following software:
 
 - <a href="https://github.com/westes/flex">Flex</a> (version >= 2.6.3)
 - <a href="https://www.gnu.org/software/bison/manual">Bison</a> (version >= 3.6)
@@ -28,7 +26,7 @@ cmake .
 make
 ```
 
-This command generates both the dynamic and the static versions of `libSapo` and, whenever the requirements are met, produced the executable `./sapo/bin/sapo`. 
+This command generates both the dynamic and the static versions of `libSapo` and, whenever the requirements are met, produces the executable `./sapo/bin/sapo`. 
 
 The stand-alone application supports multi-threading even though [it only runs one thread by default](Stand-alone-Application.md).
 
